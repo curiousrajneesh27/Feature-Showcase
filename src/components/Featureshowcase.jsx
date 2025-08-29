@@ -21,7 +21,7 @@ const features = [
     id: 3,
     title: "Action Mode",
     description: "Action mode delivers incredibly smooth-looking video that adjusts to significant shakes, motion, and vibrations — even when it's handheld.",
-    image: "https://images.pexels.com/photos/342103/pexels-photo-342103.jpeg?auto=compress&cs=tinysrgb&w=800",
+    image: "https://i.pinimg.com/736x/60/6b/c0/606bc0717982547e555a514b479365a0.jpg",
     point: "Cinematic stabilization for smooth video"
   },
   {
@@ -166,12 +166,12 @@ const FeatureShowcase = () => {
 
                 {/* iPhone Mockup */}
                 <motion.div 
-                  className="relative w-80 h-96 lg:w-80 lg:h-96 flex-shrink-0"
+                  className="relative w-64 h-[520px] mx-auto flex-shrink-0"
                   layout
                   transition={{ duration: 0.6, ease: [0.25, 0.46, 0.45, 0.94] }}
                 >
                   <motion.div 
-                    className="absolute inset-0 rounded-[3rem] overflow-hidden shadow-2xl bg-black p-2"
+                    className="absolute inset-0 rounded-[40px] overflow-hidden shadow-2xl bg-black border-[10px] border-gray-900"
                     whileHover={{ scale: 1.02 }}
                     transition={{ duration: 0.3 }}
                   >
@@ -190,7 +190,7 @@ const FeatureShowcase = () => {
                   </motion.div>
                   
                   {/* iPhone notch overlay */}
-                  <div className="absolute top-2 left-1/2 transform -translate-x-1/2 w-32 h-6 bg-black rounded-full z-10"></div>
+                  <div className="absolute top-4 left-1/2 transform -translate-x-1/2 w-32 h-4 bg-black rounded-full z-10"></div>
                 </motion.div>
               </div>
 
